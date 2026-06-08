@@ -16,7 +16,8 @@
     "lint": "eslint .",
     "format": "prettier --write .",
     "format:check": "bun run lint && prettier --check .",
-    "prepare": "husky"
+    "prepare": "husky",
+    "deploy": "bun run build && gh-pages -d dist"
   },
   "dependencies": {
     "@astrojs/mdx": "^5.0.6",
@@ -36,6 +37,7 @@
   "devDependencies": {
     "@typescript-eslint/parser": "^8.60.0",
     "eslint-plugin-deprecation": "^3.0.0",
+    "gh-pages": "^6.3.0",
     "husky": "^9.1.7",
     "lint-staged": "^17.0.5",
     "pagefind": "^1.5.2",

@@ -1,11 +1,7 @@
 name: Deploy Astro to GitHub Pages
 
 on:
-  push:
-    branches:
-      - main
-      - master
-  workflow_dispatch:
+  workflow_dispatch: # 只保留手动触发
 
 permissions:
   contents: read
